@@ -1,0 +1,298 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000024 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000009;
+		};
+		000000000000000000000025 = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000000A;
+		};
+		000000000000000000000026 = {
+			isa = PBXBuildFile;
+			productRef = 000000000000000000000023;
+		};
+		000000000000000000000038 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000009;
+		};
+		000000000000000000000039 = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000000A;
+		};
+		00000000000000000000003A = {
+			isa = PBXBuildFile;
+			productRef = 000000000000000000000037;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000009 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = MicrophoneLevels.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SpeechContrastDemo.swift;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001F = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = SpeechContrastDemo.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000033 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = SpeechContrastWatchDemo.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000021 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000026);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000035 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (00000000000000000000003A);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000001 = {
+			isa = PBXGroup;
+			children = (000000000000000000000002, 000000000000000000000003);
+			sourceTree = "<group>";
+		};
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (000000000000000000000009, 00000000000000000000000A);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 = {
+			isa = PBXGroup;
+			children = (00000000000000000000001F, 000000000000000000000033);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000001E = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000022;
+			buildPhases = (000000000000000000000020, 000000000000000000000021);
+			buildRules = ();
+			dependencies = ();
+			name = "SpeechContrastDemo-iOS";
+			packageProductDependencies = (000000000000000000000023);
+			productName = SpeechContrastDemo;
+			productReference = 00000000000000000000001F;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000032 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000036;
+			buildPhases = (000000000000000000000034, 000000000000000000000035);
+			buildRules = ();
+			dependencies = ();
+			name = "SpeechContrastDemo-Watch";
+			packageProductDependencies = (000000000000000000000037);
+			productName = SpeechContrastWatchDemo;
+			productReference = 000000000000000000000033;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000004 = {
+			isa = PBXProject;
+			buildConfigurationList = 000000000000000000000005;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 000000000000000000000001;
+			packageReferences = (000000000000000000000006);
+			productRefGroup = 000000000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (00000000000000000000001E, 000000000000000000000032);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000020 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000024, 000000000000000000000025);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000034 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000038, 000000000000000000000039);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000007 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 6.0;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000008 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 6.0;
+				CLANG_ENABLE_MODULES = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000027 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 0.1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Speech Contrast";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Measure your input level relative to the background.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				PRODUCT_NAME = SpeechContrastDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = org.speechcontrast.demo;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000028 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 0.1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Speech Contrast";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Measure your input level relative to the background.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				PRODUCT_NAME = SpeechContrastDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = org.speechcontrast.demo;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		00000000000000000000003B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 0.1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Speech Contrast";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Measure your input level relative to the background.";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				PRODUCT_NAME = SpeechContrastWatchDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = org.speechcontrast.watchdemo;
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000003C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 0.1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Speech Contrast";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Measure your input level relative to the background.";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				PRODUCT_NAME = SpeechContrastWatchDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = org.speechcontrast.watchdemo;
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000005 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000007, 000000000000000000000008);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000022 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000027, 000000000000000000000028);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000036 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000003B, 00000000000000000000003C);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		000000000000000000000006 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		000000000000000000000023 = {
+			isa = XCSwiftPackageProductDependency;
+			package = 000000000000000000000006;
+			productName = SpeechContrast;
+		};
+		000000000000000000000037 = {
+			isa = XCSwiftPackageProductDependency;
+			package = 000000000000000000000006;
+			productName = SpeechContrast;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000004;
+}

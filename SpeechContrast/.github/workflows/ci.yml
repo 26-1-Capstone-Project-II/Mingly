@@ -1,0 +1,37 @@
+name: SpeechContrast CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    container: swift:6.3.3-jammy
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: swift test
+
+  apple:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: swift test
+      - name: Build iPhone example
+        run: >-
+          xcodebuild -project Examples/SpeechContrastDemo.xcodeproj
+          -scheme SpeechContrastDemo-iOS -destination 'generic/platform=iOS Simulator'
+          CODE_SIGNING_ALLOWED=NO build
+      - name: Build Watch example
+        run: >-
+          xcodebuild -project Examples/SpeechContrastDemo.xcodeproj
+          -scheme SpeechContrastDemo-Watch -destination 'generic/platform=watchOS Simulator'
+          CODE_SIGNING_ALLOWED=NO build
